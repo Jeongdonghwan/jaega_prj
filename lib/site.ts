@@ -3,7 +3,7 @@
 
 export const SITE_URL = process.env.SITE_URL || 'https://dolbomgil.kr'; // 추천 도메인(미등록 확인 전) — 정해지면 여기만 바꾼다
 export const BRAND = '돌봄길잡이';
-export const SITE_NAME = `장기요양등급·방문요양·요양보호사 정보 | ${BRAND}`;
+export const SITE_NAME = `노인장기요양보험·장기요양등급·방문요양·요양보호사 | ${BRAND}`;
 export const SITE_DESC = '장기요양등급 신청부터 방문요양 비용, 가족요양, 복지용구, 요양보호사 자격까지 공단 자료를 기준으로 정리한 재가요양 정보.';
 export const AREA = '서울·경기';
 

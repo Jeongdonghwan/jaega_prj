@@ -12,7 +12,7 @@ export const generateStaticParams = () => CATS.map((c) => ({ cat: c.slug }));
 export function generateMetadata({ params }: { params: { cat: string } }): Metadata {
   const c = catOf(params.cat);
   if (!c) return {};
-  const title = `${c.name} 정리 | ${BRAND}`;
+  const title = `${c.title} | ${BRAND}`;
   const description = `${c.desc} ${c.name} 글을 검색이 많은 질문부터 차례로 모았습니다.`;
   return { title, description, alternates: { canonical: `/info/${c.slug}/` }, ...shareMeta('home', title, { title, description, url: `/info/${c.slug}/` }) };
 }
