@@ -5,10 +5,10 @@ import { BRAND, OPERATOR, shareMeta } from '../../lib/site';
 
 const title = `문의와 오류 제보 | ${BRAND}`;
 const description = `${BRAND}에 글의 오류, 바뀐 제도, 다뤄 주었으면 하는 주제를 알려 주세요. 개별 급여 판정은 국민건강보험공단에서 확인합니다.`;
-export const metadata: Metadata = { title, description, alternates: { canonical: '/contact/' }, ...shareMeta('home', title, { title, description, url: '/contact/' }) };
+export const metadata: Metadata = { title, description, alternates: { canonical: '/contact' }, ...shareMeta('contact', title, { title, description, url: '/contact' }) };
 
 export default function Contact() {
-  const crumbs = [{ name: '홈', path: '/' }, { name: '문의', path: '/contact/' }];
+  const crumbs = [{ name: '홈', path: '/' }, { name: '문의', path: '/contact' }];
   return (
     <main className="wrap article">
       <JsonLd data={breadcrumbJsonLd(crumbs)} />

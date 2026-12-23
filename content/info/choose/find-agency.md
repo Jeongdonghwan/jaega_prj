@@ -5,6 +5,7 @@ description: 장기요양기관은 국민건강보험공단 노인장기요양�
 keyword: 장기요양기관찾기
 volume: 4030
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 장기요양기관은 longtermcare.or.kr 에서 지역과 급여 종류를 골라 찾습니다. || 기관 정보에는 평가 결과와 정원·현원 같은 확인 항목이 있습니다. || 이 글은 특정 기관을 추천하지 않으며, 검색 화면에서 직접 비교하는 방법만 설명합니다.
 related: choose-home-care-center, grade-application, home-care-visit, day-care-center, nursing-home-admission
@@ -12,13 +13,13 @@ related: choose-home-care-center, grade-application, home-care-visit, day-care-c
 장기요양기관은 국민건강보험공단 노인장기요양보험 누리집(longtermcare.or.kr)에서 지역과 급여 종류를 골라 찾을 수 있습니다. 검색 결과에서 기관별 평가 결과와 정원 같은 항목을 함께 확인합니다. 수급자를 특정 기관에 소개·알선하는 것은 노인장기요양보험법상 금지되어 있어, 이 글은 기관을 추천하거나 순위를 매기지 않고 찾는 방법과 보는 항목만 안내합니다.
 
 ## 먼저 정해 둘 것은 무엇인가요?
-기관을 찾기 전에 어떤 급여가 필요한지 정해야 검색 조건을 고를 수 있습니다. 장기요양등급이 아직 없다면 기관을 찾기 전에 [장기요양등급 신청](/info/grade/grade-application/)부터 진행합니다.
+기관을 찾기 전에 어떤 급여가 필요한지 정해야 검색 조건을 고를 수 있습니다. 장기요양등급이 아직 없다면 기관을 찾기 전에 [장기요양등급 신청](/bbs/rwdboard/grade/grade-application)부터 진행합니다.
 
 | 필요한 도움 | 찾을 기관 종류 | 더 알아볼 글 |
 |---|---|---|
-| 집에서 돌봄 | 방문요양 기관 | [방문요양](/info/service/home-care-visit/) |
-| 낮 동안 보호 | 주야간보호센터 | [주야간보호센터](/info/service/day-care-center/) |
-| 시설 입소 | 노인요양시설·공동생활가정 | [요양원 입소 조건](/info/service/nursing-home-admission/) |
+| 집에서 돌봄 | 방문요양 기관 | [방문요양](/page/page26/home-care-visit) |
+| 낮 동안 보호 | 주야간보호센터 | [주야간보호센터](/page/page26/day-care-center) |
+| 시설 입소 | 노인요양시설·공동생활가정 | [요양원 입소 조건](/page/page26/nursing-home-admission) |
 
 방문목욕·방문간호처럼 일부 급여만 따로 쓰는 경우에도 같은 방식으로 급여 종류를 골라 검색합니다.
 
@@ -41,7 +42,7 @@ related: choose-home-care-center, grade-application, home-care-visit, day-care-c
 - 설립 형태와 운영 기간: 기관 정보로 제공되는 항목
 - 행정처분 이력 등 공개 항목이 있다면 그 내용
 
-화면에 표시되는 항목은 기관 종류에 따라 다릅니다. 평가 결과를 읽는 방법과 계약 전 확인 사항은 [방문요양센터 고르는 법](/info/choose/choose-home-care-center/)에서 이어서 설명합니다.
+화면에 표시되는 항목은 기관 종류에 따라 다릅니다. 평가 결과를 읽는 방법과 계약 전 확인 사항은 [방문요양센터 고르는 법](/bbs/rwdboard/choose/choose-home-care-center)에서 이어서 설명합니다.
 
 ## 평가 결과는 어떻게 활용하나요?
 평가 결과는 기관을 줄 세우는 순위표가 아니라 최소한의 점검 자료입니다. 같은 지역의 기관들을 비교할 때 평가 항목이 있는지, 최근 평가인지 확인하는 용도로 씁니다. 평가가 없는 신규 기관은 평가 결과 대신 운영 현황과 직접 방문 상담으로 판단해야 합니다.

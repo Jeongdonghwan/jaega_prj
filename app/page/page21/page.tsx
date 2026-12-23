@@ -1,20 +1,23 @@
 import type { Metadata } from 'next';
-import { Crumbs, JsonLd } from '../../components/Common';
-import { breadcrumbJsonLd } from '../../lib/jsonld';
-import { BRAND, OPERATOR, shareMeta } from '../../lib/site';
+import { Crumbs, JsonLd } from '../../../components/Common';
+import { breadcrumbJsonLd } from '../../../lib/jsonld';
+import { BRAND, OPERATOR, UPDATED, shareMeta } from '../../../lib/site';
+import { Side } from '../../../components/Find';
+import { getPosts } from '../../../lib/posts';
 
 const title = `사이트 소개와 글 작성 원칙 | ${BRAND}`;
 const description = `${BRAND}는 장기요양등급과 재가요양 제도를 공단·보건복지부 자료 기준으로 정리하는 정보 사이트입니다. 글 작성 원칙과 출처 표기 방식.`;
-export const metadata: Metadata = { title, description, alternates: { canonical: '/about/' }, ...shareMeta('home', title, { title, description, url: '/about/' }) };
+export const metadata: Metadata = { title, description, alternates: { canonical: '/page/page21' }, ...shareMeta('about', title, { title, description, url: '/page/page21' }) };
 
 export default function About() {
-  const crumbs = [{ name: '홈', path: '/' }, { name: '사이트 소개', path: '/about/' }];
+  const crumbs = [{ name: '홈', path: '/' }, { name: '사이트 소개', path: '/page/page21' }];
   return (
     <main className="wrap article">
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <Crumbs items={crumbs.slice(0, 1)} />
       <h1>사이트 소개</h1>
       <div className="body">
+        <Side title="이 사이트의 기준" rows={[['수치 기준', '2026년'], ['자료 출처', '국민건강보험공단, 보건복지부'], ['정보 글', `${getPosts().length}편`], ['최근 개정', UPDATED]]} />
         <p>{BRAND}는 부모님의 돌봄을 알아보는 보호자와 어르신 본인, 요양보호사로 일하려는 분을 위해 노인장기요양보험과 재가요양(방문요양·방문목욕·방문간호·주야간보호 등) 제도를 정리하는 정보 사이트입니다.</p>
         <h2>글을 쓰는 원칙</h2>
         <ul>

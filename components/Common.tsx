@@ -1,6 +1,7 @@
 import Link from 'next/link';
-import { BRAND, OPERATOR } from '../lib/site';
-import { CATS } from '../lib/cats';
+import { BRAND, OPERATOR, FIND_ON } from '../lib/site';
+import { TOOLS } from '../lib/tools';
+import { CATS, P, catPath } from '../lib/cats';
 import type { Block, Post } from '../lib/posts';
 import { postPath } from '../lib/posts';
 
@@ -10,15 +11,30 @@ export const JsonLd = ({ data }: { data: object | object[] }) => (
 
 export const fmt = (d: string) => d.replace(/-/g, '.');
 
+// 기능 줄 — 질문형 이름 + 작은 원래 말. 기관 찾기는 표본 빌드(FIND_SAMPLE=1)에서만 나온다.
+export const TOOL_NAV = [
+  ...(FIND_ON ? [{ path: '/find', q: '우리 동네엔 어디 있나요?', name: '기관 찾기' }] : []),
+  ...Object.values(TOOLS).map((t) => ({ path: t.path, q: t.q, name: t.small })),
+];
+
 export const Header = () => (
   <header className="site-head">
     <div className="wrap head-row">
       <Link prefetch={false} href="/" className="brand">{BRAND}</Link>
-      <nav className="head-nav" aria-label="분류">
-        {CATS.slice(0, 5).map((c) => <Link prefetch={false} key={c.slug} href={`/info/${c.slug}/`}>{c.name}</Link>)}
-        <Link prefetch={false} href="/info/">전체 글</Link>
+      <nav className="head-nav" aria-label="메뉴">
+        <Link prefetch={false} href={P.guide}>처음이라면</Link>
+        {['family-care', 'service', 'cost'].map((k) => <Link prefetch={false} key={k} href={catPath(k)}>{CATS.find((c) => c.slug === k)!.name}</Link>)}
+        <Link prefetch={false} href={P.all}>전체 글</Link>
+        <Link prefetch={false} href={P.qna}>자주 묻는 질문</Link>
+        <Link prefetch={false} href={P.about}>사이트 소개</Link>
       </nav>
     </div>
+    <nav className="head-tools" aria-label="찾기와 확인">
+      <div className="wrap">
+        <p>내 상황으로 찾기</p>
+        <ul>{TOOL_NAV.map((t) => <li key={t.path}><Link prefetch={false} href={t.path}><strong>{t.q}</strong><span>{t.name}</span></Link></li>)}</ul>
+      </div>
+    </nav>
   </header>
 );
 
@@ -29,13 +45,14 @@ export const Footer = () => (
         <p className="foot-brand">{BRAND}</p>
         <p>노인장기요양보험과 재가요양을 공단·보건복지부 자료 기준으로 정리하는 정보 사이트입니다. 개별 판정과 급여는 국민건강보험공단(1577-1000)에서 확인해 주세요. 의학적 판단이 필요한 내용은 의료진과 상담하시기 바랍니다.</p>
       </div>
-      <ul className="foot-cats">{CATS.map((c) => <li key={c.slug}><Link prefetch={false} href={`/info/${c.slug}/`}>{c.name}</Link></li>)}</ul>
+      <ul className="foot-cats">{CATS.map((c) => <li key={c.slug}><Link prefetch={false} href={catPath(c.slug)}>{c.name}</Link></li>)}</ul>
       <ul className="foot-cats">
-        <li><Link prefetch={false} href="/guide/">처음이라면</Link></li>
-        <li><Link prefetch={false} href="/qna/">자주 묻는 질문</Link></li>
-        <li><Link prefetch={false} href="/about/">사이트 소개</Link></li>
-        <li><Link prefetch={false} href="/privacy/">개인정보처리방침</Link></li>
-        <li><Link prefetch={false} href="/contact/">문의</Link></li>
+        {TOOL_NAV.map((t) => <li key={t.path}><Link prefetch={false} href={t.path}>{t.name}</Link></li>)}
+        <li><Link prefetch={false} href={P.guide}>처음이라면</Link></li>
+        <li><Link prefetch={false} href={P.qna}>자주 묻는 질문</Link></li>
+        <li><Link prefetch={false} href={P.about}>사이트 소개</Link></li>
+        <li><a href={P.privacy}>개인정보처리방침</a></li>
+        <li><Link prefetch={false} href={P.contact}>문의</Link></li>
         {OPERATOR.email && <li>{OPERATOR.email}</li>}
       </ul>
     </div>
@@ -88,4 +105,21 @@ export const PostList = ({ posts, showCat, brief }: { posts: Post[]; showCat?: b
       </li>
     ))}
   </ol>
+);
+
+// 등급별 월 한도액 표 — 금액 아래 막대는 가장 큰 한도액에 견준 길이
+export const LimitTable = ({ rows, last }: { rows: [string, string, string][]; last: string }) => {
+  const n = (x: string) => Number(x.replace(/[^0-9]/g, ''));
+  const max = Math.max(...rows.map((r) => n(r[1])));
+  return (
+    <table className="limit">
+      <thead><tr><th scope="col">등급</th><th scope="col">월 한도액</th><th scope="col">{last}</th></tr></thead>
+      <tbody>{rows.map(([g, a, b]) => <tr key={g}><td data-l="등급">{g}</td><td data-l="월 한도액"><span>{a}</span><i style={{ width: `${Math.round(n(a) / max * 100)}%` }} /></td><td data-l="본인부담">{b}</td></tr>)}</tbody>
+    </table>
+  );
+};
+
+// 순서 그림 — 번호 칸을 가로로 잇는다(좁은 화면은 세로)
+export const Flow = ({ steps }: { steps: [string, string][] }) => (
+  <ol className="flow">{steps.map(([t, d]) => <li key={t}><strong>{t}</strong><span>{d}</span></li>)}</ol>
 );

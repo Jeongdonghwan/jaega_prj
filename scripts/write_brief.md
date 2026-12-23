@@ -37,7 +37,7 @@ related: grade-criteria, doctor-opinion-and-visit, grade-benefits
 | 표 | 1개 이상(등급별 비교, 서비스 비교, 단계별 할 일 등) |
 | `## 자주 묻는 질문` | `### 질문?` + 답 문단, **3~5개**. 본문과 같은 문장 반복 금지 |
 | `## 출처` | 맨 끝. `- 기관 | 문서·페이지 이름 | https://주소 | 2026-12-17` 형식. 본문에 쓴 제도 설명의 근거(법령, 공단 안내 페이지). {{키}} 로 쓴 수치의 출처는 자동으로 붙으니 다시 적지 않아도 된다 |
-| 안쪽 링크 | 3~6개, `[주제를 말하는 글자](/info/<cat>/<slug>/)` — plan.json 에 있는 글만. "여기" 금지 |
+| 안쪽 링크 | 3~6개, `[주제를 말하는 글자](/bbs/rwdboard/<cat>/<slug>)` (끝에 / 없음. family-care 는 `/page/page25/<slug>`, service 는 `/page/page26/<slug>`, cost 는 `/page/page15/<slug>`) — plan.json 에 있는 글만. "여기" 금지 |
 | 같은 문장 | 한 글 안에서 20자 넘는 같은 문장 두 번 금지 |
 
 ## 수치 — 가장 중요

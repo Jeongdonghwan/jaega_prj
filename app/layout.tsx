@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { Header, Footer, JsonLd } from '../components/Common';
 import { orgJsonLd, siteJsonLd } from '../lib/jsonld';
-import { SITE_URL, SITE_NAME, SITE_DESC, BRAND, NAVER_VERIFY, GOOGLE_VERIFY } from '../lib/site';
+import { SITE_URL, SITE_NAME, SITE_DESC, BRAND, NAVER_VERIFY, GOOGLE_VERIFY, keywordsFor } from '../lib/site';
 
 const other: Record<string, string> = {};
 if (NAVER_VERIFY) other['naver-site-verification'] = NAVER_VERIFY;
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
   description: SITE_DESC,
+  keywords: keywordsFor(),
   applicationName: BRAND,
   verification: { ...(GOOGLE_VERIFY ? { google: GOOGLE_VERIFY } : {}), other },
 };

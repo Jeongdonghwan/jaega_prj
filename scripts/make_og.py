@@ -61,6 +61,13 @@ def main(force):
         cat = os.path.basename(os.path.dirname(f))
         if m.get('slug') and m.get('date', '9') <= TODAY:
             jobs.append((f"info-{cat}-{m['slug']}", CATS.get(cat, ''), m['title'].strip('"\'')))
+    # 글이 아닌 쪽 — 분류 허브·질문 쪽·고정 쪽·기능 쪽(쪽마다 다른 그림)
+    cats = re.findall(r"slug: '([\w-]+)', title: '([^']+)', name: '([^']+)'", open(os.path.join(ROOT, 'lib', 'cats.ts'), encoding='utf-8').read())
+    for slug, title, name in cats:
+        jobs += [(f'cat-{slug}', name, title), (f'qna-{slug}', '자주 묻는 질문', f'{name} 자주 묻는 질문')]
+    jobs += [('qna', '자주 묻는 질문', '장기요양 자주 묻는 질문 모음'), ('all', '전체 글', '장기요양·재가요양 정보 전체'), ('guide', '처음이라면', '장기요양 처음 알아볼 때 읽는 순서'),
+             ('about', '사이트 소개', f'{BRAND} 소개'), ('contact', '문의', f'{BRAND} 문의'), ('privacy', '개인정보처리방침', '개인정보처리방침'),
+             ('welfare', '내가 받을 수 있는 복지는?', '노인복지 제도 대상과 신청하는 곳'), ('homecare', '내가 받을 수 있는 재가서비스는?', '등급별 재가서비스 월 한도액과 본인부담금'), ('fit', '나에게 맞는 노인복지는?', '방문요양·주야간보호·요양원 비교')]
     n = 0
     for key, label, title in jobs:
         p = os.path.join(OUT, f'{key}.jpg')

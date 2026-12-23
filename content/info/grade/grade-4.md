@@ -5,13 +5,14 @@ description: 4등급은 인정점수 51점 이상 60점 미만으로, 월 한도
 keyword: 장기요양등급4등급
 volume: 1560
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 4등급은 인정점수 51점 이상 60점 미만을 받은 수급자입니다 || 2026년 기준 재가급여 월 한도액은 {{home_limit_2026_g4}}이고 본인부담은 이용한 급여비용의 {{copay_home}}입니다 || 한도 안에서 방문요양·주야간보호·방문목욕 등을 섞어 쓸 수 있습니다 || 요양원(시설급여)은 원칙이 아니라 예외 사유가 인정될 때 입소합니다
 related: grade-criteria, grade-benefits, monthly-limit-copay, nursing-home-admission, day-care-center
 ---
 장기요양등급 4등급은 장기요양인정 점수가 51점 이상 60점 미만으로 판정된 상태입니다. 일상생활에서 일정 부분 도움이 필요한 어르신이 여기에 해당하고, 2026년 기준 재가급여 월 한도액은 {{home_limit_2026_g4}}입니다.
 
-이 글은 4등급 판정을 받은 뒤 그 한도를 어떻게 나눠 쓰는지, 요양원에는 들어갈 수 있는지를 순서대로 설명합니다. 등급 전체의 점수 구간은 [장기요양등급 기준](/info/grade/grade-criteria/) 글에서 함께 볼 수 있습니다.
+이 글은 4등급 판정을 받은 뒤 그 한도를 어떻게 나눠 쓰는지, 요양원에는 들어갈 수 있는지를 순서대로 설명합니다. 등급 전체의 점수 구간은 [장기요양등급 기준](/bbs/rwdboard/grade/grade-criteria) 글에서 함께 볼 수 있습니다.
 
 ## 4등급 점수 구간과 상태
 
@@ -23,7 +24,7 @@ related: grade-criteria, grade-benefits, monthly-limit-copay, nursing-home-admis
 
 재가급여는 월 한도액 안에서 이용한 급여비용만 공단이 지원합니다. 4등급 한도액은 2026년 기준 월 {{home_limit_2026_g4}}이고, 2025년의 {{home_limit_2025_g4}}보다 올랐습니다. 이 한도에는 복지용구가 들어 있지 않고, 복지용구는 연 {{welfare_equip_limit}} 한도가 따로 있습니다.
 
-본인부담률은 재가급여 기준 급여비용의 {{copay_home}}입니다. 한도를 전부 쓰면 본인부담은 한도액의 {{copay_home}}인 211,455원이 상한 계산값입니다. 감경 대상이면 부담률이 낮아지는데, 자세한 구간은 [본인부담금과 월 한도액](/info/cost/monthly-limit-copay/) 글에 있습니다.
+본인부담률은 재가급여 기준 급여비용의 {{copay_home}}입니다. 한도를 전부 쓰면 본인부담은 한도액의 {{copay_home}}인 211,455원이 상한 계산값입니다. 감경 대상이면 부담률이 낮아지는데, 자세한 구간은 [본인부담금과 월 한도액](/page/page15/monthly-limit-copay) 글에 있습니다.
 
 ## 한도를 나눠 쓰는 두 가지 예
 
@@ -40,7 +41,7 @@ related: grade-criteria, grade-benefits, monthly-limit-copay, nursing-home-admis
 
 4등급은 원칙적으로 재가급여를 이용하는 등급이고, 요양원 같은 시설급여는 예외 사유가 인정될 때 가능합니다. 시설급여는 보통 1~2등급 수급자가 대상이며, 3~5등급은 가족의 수발이 어렵거나 주거환경상 재가 이용이 곤란한 경우처럼 정해진 사유를 확인받아야 합니다. 사유의 범위와 절차는 국민건강보험공단(1577-1000)에서 확인하는 것이 정확합니다.
 
-시설에 들어가면 일 단위 급여비용에 본인부담률 {{copay_facility}}가 적용됩니다. 2026년 노인요양시설 3~5등급 1일 급여비용은 요양보호사 배치 기준을 충족한 시설에서 {{facility_nursinghome_g3_5}}입니다. 입소 조건과 재가·시설 선택 기준은 [요양원 입소조건](/info/service/nursing-home-admission/) 글에서 따로 다룹니다.
+시설에 들어가면 일 단위 급여비용에 본인부담률 {{copay_facility}}가 적용됩니다. 2026년 노인요양시설 3~5등급 1일 급여비용은 요양보호사 배치 기준을 충족한 시설에서 {{facility_nursinghome_g3_5}}입니다. 입소 조건과 재가·시설 선택 기준은 [요양원 입소조건](/page/page26/nursing-home-admission) 글에서 따로 다룹니다.
 
 ## 4등급에서 많이 쓰는 서비스 고르기
 
@@ -52,7 +53,7 @@ related: grade-criteria, grade-benefits, monthly-limit-copay, nursing-home-admis
 | 주야간보호 8~10시간 | {{daycare_8_10_g4}}/일 | 낮 시간 돌봄 공백이 클 때 |
 | 방문목욕(차량 없이) | {{bath_no_vehicle}}/회 | 집 목욕이 어려울 때 |
 
-방문요양과 주야간보호의 차이는 [주야간보호센터](/info/service/day-care-center/) 글에서 비교했습니다. 등급으로 받을 수 있는 서비스 전체는 [장기요양등급 혜택](/info/grade/grade-benefits/) 글에서 볼 수 있습니다.
+방문요양과 주야간보호의 차이는 [주야간보호센터](/page/page26/day-care-center) 글에서 비교했습니다. 등급으로 받을 수 있는 서비스 전체는 [장기요양등급 혜택](/bbs/rwdboard/grade/grade-benefits) 글에서 볼 수 있습니다.
 
 ## 자주 묻는 질문
 

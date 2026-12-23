@@ -5,6 +5,7 @@ description: 요양보호사는 어르신의 신체활동·일상생활·정서 
 keyword: 요양보호사하는일
 volume: 3200
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 요양보호사는 목욕·식사·이동 도움 같은 신체활동, 청소·식사 준비 같은 일상생활, 말벗 같은 정서 지원을 합니다. || 주사·상처 처치 같은 의료행위와 어르신 외 가족을 위한 가사는 업무가 아닙니다. || 재가는 어르신 집에서 일대일로, 시설은 여러 입소자를 교대로 돌본다는 점이 다릅니다.
 related: caregiver-license, caregiver-salary, home-care-visit, bath-visit, find-agency
@@ -20,12 +21,12 @@ related: caregiver-license, caregiver-salary, home-care-visit, bath-visit, find-
 | 일상생활 지원 | 어르신 방 청소, 어르신 식사 준비, 세탁 | 어르신 본인 몫만 |
 | 정서 지원 | 말벗, 산책 동행, 병원·관공서 외출 동행 | 장기요양 계획서에 따름 |
 
-방문목욕처럼 별도 급여로 분리된 서비스는 요양보호사가 하더라도 이용 방식이 다릅니다. 자세한 내용은 [방문목욕 서비스](/info/service/bath-visit/) 글을 참고하세요.
+방문목욕처럼 별도 급여로 분리된 서비스는 요양보호사가 하더라도 이용 방식이 다릅니다. 자세한 내용은 [방문목욕 서비스](/page/page26/bath-visit) 글을 참고하세요.
 
 ## 어르신 집에서는 어떤 일을 하나요?
 방문요양 요양보호사는 센터가 배정한 시간 동안 한 어르신을 돌봅니다. 장기요양 급여 제공 계획서에 적힌 내용이 업무의 기준입니다. 계획서에 없는 일을 요구하더라도 요양보호사가 임의로 받아들이면 곤란해질 수 있으므로, 새로운 요청은 센터에 먼저 알리고 계획을 고쳐야 합니다.
 
-제공 시간과 시작 순서는 [방문요양 이용 안내](/info/service/home-care-visit/) 글에서 다룹니다.
+제공 시간과 시작 순서는 [방문요양 이용 안내](/page/page26/home-care-visit) 글에서 다룹니다.
 
 ## 요양보호사가 하면 안 되는 일은 무엇인가요?
 수급자인 어르신을 위한 일이 아니면 업무가 아닙니다. 대표적인 경계는 다음과 같습니다.
@@ -45,7 +46,7 @@ related: caregiver-license, caregiver-salary, home-care-visit, bath-visit, find-
 ## 재가와 시설은 어떻게 다른가요?
 재가는 어르신 집이라는 한 공간에서 한 분을 일대일로 돌보고, 시설은 여러 입소자를 교대 근무로 돌봅니다. 재가는 어르신과의 관계가 깊어지는 대신 혼자 판단해야 할 순간이 많고, 시설은 팀으로 일해 업무 분담이 분명한 대신 한 번에 돌보는 인원이 늘어납니다.
 
-임금과 근무시간 구조의 차이는 [요양보호사 월급 구조](/info/caregiver/caregiver-salary/) 글에서 정리했습니다. 일을 시작하려면 먼저 [요양보호사 자격증 따는 순서](/info/caregiver/caregiver-license/)를 확인하세요.
+임금과 근무시간 구조의 차이는 [요양보호사 월급 구조](/bbs/rwdboard/caregiver/caregiver-salary) 글에서 정리했습니다. 일을 시작하려면 먼저 [요양보호사 자격증 따는 순서](/bbs/rwdboard/caregiver/caregiver-license)를 확인하세요.
 
 ## 자주 묻는 질문
 ### 요양보호사가 약을 줘도 되나요?

@@ -5,6 +5,7 @@ description: 방문요양비용은 1회 수가에 횟수를 곱해 구하며, �
 keyword: 방문요양비용
 volume: 840
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 방문요양 한 달 비용은 1회 급여비용에 이용 횟수를 곱한 값입니다 || 본인부담은 그 금액의 {{copay_home}}이고 월 한도를 넘긴 부분은 전액 본인 부담입니다 || 2026년 기준 180분 1회는 {{visit_care_180}}이어서 월 20일이면 급여비용 1,140,400원, 본인부담 171,060원입니다 || 5등급은 한도가 낮아 같은 이용도 초과할 수 있습니다
 related: monthly-limit-copay, home-care-visit, grade-4, choose-home-care-center, family-caregiver-pay
@@ -15,7 +16,7 @@ related: monthly-limit-copay, home-care-visit, grade-4, choose-home-care-center,
 
 계산은 두 줄입니다. 급여비용 = 1회 수가 × 이용 횟수, 본인부담 = 급여비용 × {{copay_home}}. 공단이 고시한 수가는 방문 시간 구간별로 정해져 있어, 3시간짜리 한 번이 1시간짜리 세 번보다 보통 적게 듭니다.
 
-급여비용이 월 한도액을 넘으면 넘은 금액은 공단 지원 없이 전액 본인 부담이므로, 마지막에 등급별 한도와 비교합니다. 한도 표는 [본인부담금과 월 한도액](/info/cost/monthly-limit-copay/) 글에 있습니다.
+급여비용이 월 한도액을 넘으면 넘은 금액은 공단 지원 없이 전액 본인 부담이므로, 마지막에 등급별 한도와 비교합니다. 한도 표는 [본인부담금과 월 한도액](/page/page15/monthly-limit-copay) 글에 있습니다.
 
 ## 시간대별 수가표
 
@@ -69,13 +70,13 @@ related: monthly-limit-copay, home-care-visit, grade-4, choose-home-care-center,
 
 ## 감경 대상이면 얼마나 줄어드나
 
-본인부담 40% 감경 대상은 재가 부담률 9%, 60% 감경은 6%이고, 기초생활수급자는 면제입니다. 월 20일 3시간(급여비용 1,140,400원) 기준으로 9%는 102,636원, 6%는 68,424원입니다. 감경 대상 구분은 [본인부담금과 월 한도액](/info/cost/monthly-limit-copay/) 글에 정리했습니다.
+본인부담 40% 감경 대상은 재가 부담률 9%, 60% 감경은 6%이고, 기초생활수급자는 면제입니다. 월 20일 3시간(급여비용 1,140,400원) 기준으로 9%는 102,636원, 6%는 68,424원입니다. 감경 대상 구분은 [본인부담금과 월 한도액](/page/page15/monthly-limit-copay) 글에 정리했습니다.
 
 ## 센터와 가족 요양보호사 비용은 다른가?
 
-방문요양 수가는 센터가 달라도 같습니다. 센터마다 다른 것은 요양보호사 배정과 교체 방식, 계약 조건입니다. 센터 고르는 법은 [방문요양센터 고르는 법](/info/choose/choose-home-care-center/) 글에서 설명합니다.
+방문요양 수가는 센터가 달라도 같습니다. 센터마다 다른 것은 요양보호사 배정과 교체 방식, 계약 조건입니다. 센터 고르는 법은 [방문요양센터 고르는 법](/bbs/rwdboard/choose/choose-home-care-center) 글에서 설명합니다.
 
-가족이 요양보호사로 돌보면 인정 시간이 하루 60분 급여비용 기준으로 제한되는 등 산정이 달라집니다. 구조는 [가족요양보호사 급여](/info/family-care/family-caregiver-pay/) 글에서 따로 다룹니다. 서비스 내용은 [방문요양 안내](/info/service/home-care-visit/) 글에서 볼 수 있습니다.
+가족이 요양보호사로 돌보면 인정 시간이 하루 60분 급여비용 기준으로 제한되는 등 산정이 달라집니다. 구조는 [가족요양보호사 급여](/page/page25/family-caregiver-pay) 글에서 따로 다룹니다. 서비스 내용은 [방문요양 안내](/page/page26/home-care-visit) 글에서 볼 수 있습니다.
 
 ## 자주 묻는 질문
 

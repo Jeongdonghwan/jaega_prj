@@ -5,6 +5,7 @@ description: 요양보호사시험은 상시 CBT로 필기 35문항·실기 45�
 keyword: 요양보호사시험
 volume: 33170
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 시험은 한국보건의료인국가시험원이 컴퓨터(CBT)로 상시 시행합니다. || 필기 35문항·실기 45문항을 각각 90분 동안 풀고, 각각 만점의 60% 이상이면 합격입니다. || 합격 발표는 시험일 다음날 오전 10시 이후이며, 2026년 일정은 시행계획 공고에서 확인합니다.
 related: caregiver-license, caregiver-duties, caregiver-salary, find-agency
@@ -50,9 +51,9 @@ related: caregiver-license, caregiver-duties, caregiver-salary, find-agency
 시험 시간은 필기와 실기가 각각 90분이라 시간이 부족한 편은 아니지만, 모르는 문제에 오래 머물지 않고 표시해 두었다가 돌아오는 방식이 안정적입니다.
 
 ## 불합격하면 어떻게 하나요?
-재응시 가능 횟수나 간격 같은 세부 규정은 시험원 공고에 따릅니다. 상시 시행이므로 부족했던 영역을 보강하고 다시 신청하는 경우가 일반적입니다. 응시 자격과 교육 이수 기록의 유효성은 [요양보호사자격증 따는 순서](/info/caregiver/caregiver-license/)에서 단계별로 확인할 수 있습니다.
+재응시 가능 횟수나 간격 같은 세부 규정은 시험원 공고에 따릅니다. 상시 시행이므로 부족했던 영역을 보강하고 다시 신청하는 경우가 일반적입니다. 응시 자격과 교육 이수 기록의 유효성은 [요양보호사자격증 따는 순서](/bbs/rwdboard/caregiver/caregiver-license)에서 단계별로 확인할 수 있습니다.
 
-합격 후 일자리를 구하는 방법은 [장기요양기관 찾기](/info/choose/find-agency/) 글을, 일의 범위는 [요양보호사가 하는 일](/info/caregiver/caregiver-duties/) 글을 참고하세요.
+합격 후 일자리를 구하는 방법은 [장기요양기관 찾기](/bbs/rwdboard/choose/find-agency) 글을, 일의 범위는 [요양보호사가 하는 일](/bbs/rwdboard/caregiver/caregiver-duties) 글을 참고하세요.
 
 ## 자주 묻는 질문
 ### 필기와 실기를 따로 합격할 수 있나요?

@@ -2,48 +2,43 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getPosts, getPost, postPath, ogKey, relatedOf } from '../../../../lib/posts';
-import { catOf } from '../../../../lib/cats';
-import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '../../../../lib/jsonld';
-import { Blocks, Crumbs, Inline, JsonLd, PostList, fmt } from '../../../../components/Common';
-import FontSize from '../../../../components/FontSize';
-import { BRAND, shareMeta } from '../../../../lib/site';
+import { getPost, postPath, ogKey, relatedOf } from '../lib/posts';
+import { P, PAGE_OF, catOf, catPath } from '../lib/cats';
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, itemListJsonLd } from '../lib/jsonld';
+import { Blocks, Crumbs, Inline, JsonLd, PostList, fmt } from './Common';
+import FontSize from './FontSize';
+import { BRAND, shareMeta, keywordsFor } from '../lib/site';
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  const ps = getPosts();
-  return ps.length ? ps.map((p) => ({ cat: p.cat, slug: p.slug })) : [{ cat: 'grade', slug: '_none' }];
-}
-
-export function generateMetadata({ params }: { params: { cat: string; slug: string } }): Metadata {
-  const p = getPost(params.cat, params.slug);
+export function postMeta(cat: string, slug: string): Metadata {
+  const p = getPost(cat, slug);
   if (!p) return {};
   const url = postPath(p);
-  const share = shareMeta(ogKey(p), p.title, { title: p.title, description: p.description, url });
+  const title = p.title.length + BRAND.length + 3 <= 40 ? `${p.title} | ${BRAND}` : p.title; // og:title 도 같은 값
+  const share = shareMeta(ogKey(p), p.title, { title, description: p.description, url });
   return {
-    title: p.title.length + BRAND.length + 3 <= 40 ? `${p.title} | ${BRAND}` : p.title,
+    title,
     description: p.description,
+    keywords: keywordsFor(p.keyword),
     alternates: { canonical: url },
     ...share,
     openGraph: { ...share.openGraph, type: 'article', publishedTime: p.date, modifiedTime: p.updated },
   };
 }
 
-export default function PostPage({ params }: { params: { cat: string; slug: string } }) {
-  const p = getPost(params.cat, params.slug);
+export default function PostView({ cat, slug }: { cat: string; slug: string }) {
+  const p = getPost(cat, slug);
   if (!p) notFound();
   const c = catOf(p.cat)!;
   const path = postPath(p);
   const rel = relatedOf(p);
-  const crumbs = [{ name: '홈', path: '/' }, { name: c.name, path: `/info/${c.slug}/` }, { name: p.title, path }];
+  const crumbs = [{ name: '홈', path: '/' }, ...(PAGE_OF[c.slug] ? [] : [{ name: '전체 글', path: P.all }]), { name: c.name, path: catPath(c.slug) }, { name: p.title, path }];
   return (
     <main className="wrap article">
-      <JsonLd data={[breadcrumbJsonLd(crumbs), articleJsonLd(p), ...(p.faq.length ? [faqJsonLd(p.faq)] : [])]} />
-      <Crumbs items={crumbs.slice(0, 2)} />
+      <JsonLd data={[breadcrumbJsonLd(crumbs), articleJsonLd(p), ...(p.faq.length ? [faqJsonLd(p.faq)] : []), ...(rel.length ? [itemListJsonLd(rel)] : [])]} />
+      <Crumbs items={crumbs.slice(0, -1)} />
       <h1>{p.title}</h1>
       <div className="meta-row">
-        <div className="meta">{fmt(p.date)} 작성 · {fmt(p.updated)} 수정 · <b>{p.baseYear}년 기준</b></div>
+        <div className="meta"><time dateTime={p.date}>{fmt(p.date)}</time> 작성 · <time dateTime={p.updated}>{fmt(p.updated)}</time> 수정 · <b>{p.baseYear}년 기준</b></div>
         <FontSize />
       </div>
       {p.summary.length > 0 && (
@@ -56,8 +51,10 @@ export default function PostPage({ params }: { params: { cat: string; slug: stri
         <Blocks blocks={p.lead} />
         {p.sections.length > 2 && (
           <nav className="toc" aria-labelledby="toc-h">
-            <p id="toc-h">목차</p>
-            <ol>{p.sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.h}</a></li>)}{p.faq.length > 0 && <li><a href="#faq">자주 묻는 질문</a></li>}</ol>
+            <div>
+              <p id="toc-h">목차</p>
+              <ol>{p.sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.h}</a></li>)}{p.faq.length > 0 && <li><a href="#faq">자주 묻는 질문</a></li>}</ol>
+            </div>
           </nav>
         )}
         {p.sections.map((s) => (
@@ -90,7 +87,7 @@ export default function PostPage({ params }: { params: { cat: string; slug: stri
           <PostList posts={rel} showCat brief />
         </section>
       )}
-      <p className="back"><Link prefetch={false} href={`/info/${c.slug}/`}>{c.name} 글 전체</Link></p>
+      <p className="back"><Link prefetch={false} href={catPath(c.slug)}>{c.name} 글 전체</Link></p>
     </main>
   );
 }

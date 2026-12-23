@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
-import { Crumbs, JsonLd } from '../../components/Common';
-import { breadcrumbJsonLd } from '../../lib/jsonld';
-import { BRAND, OPERATOR, UPDATED, shareMeta } from '../../lib/site';
+import { Crumbs, JsonLd } from '../../../components/Common';
+import { breadcrumbJsonLd } from '../../../lib/jsonld';
+import { BRAND, OPERATOR, UPDATED, shareMeta } from '../../../lib/site';
 
 const title = `개인정보처리방침 | ${BRAND}`;
 const description = `${BRAND}의 개인정보처리방침. 수집하는 정보, 이용 목적, 보관 기간, 쿠키와 광고에 관한 안내.`;
-export const metadata: Metadata = { title, description, alternates: { canonical: '/privacy/' }, ...shareMeta('home', title, { title, description, url: '/privacy/' }) };
+export const metadata: Metadata = { title, description, alternates: { canonical: '/shop_info/agree.htm' }, ...shareMeta('privacy', title, { title, description, url: '/shop_info/agree.htm' }) };
 
 export default function Privacy() {
-  const crumbs = [{ name: '홈', path: '/' }, { name: '개인정보처리방침', path: '/privacy/' }];
+  const crumbs = [{ name: '홈', path: '/' }, { name: '개인정보처리방침', path: '/shop_info/agree.htm' }];
   return (
     <main className="wrap article">
       <JsonLd data={breadcrumbJsonLd(crumbs)} />

@@ -5,6 +5,7 @@ description: 요양보호사월급은 시급에 월 근무시간을 곱해 정�
 keyword: 요양보호사월급
 volume: 12890
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 월급은 시급 × 월 근무시간에 장기근속장려금 같은 수당을 더한 구조입니다. || 재가는 어르신 방문 시간만큼, 시설은 교대 근무표대로 일해 소득이 달라집니다. || 장기요양 수가는 기관에 지급되는 돈이며 요양보호사 임금과는 다른 숫자입니다.
 related: caregiver-duties, caregiver-license, home-care-visit, home-care-cost, find-agency
@@ -27,7 +28,7 @@ related: caregiver-duties, caregiver-license, home-care-visit, home-care-cost, f
 ## 장기요양 수가와 임금은 같은 돈인가요?
 다릅니다. 수가는 장기요양기관이 공단과 어르신에게서 받는 급여비용입니다. 2026년 기준 방문요양 60분 이상 1회 급여비용은 {{visit_care_60}}이고, 이 돈은 기관이 받아 운영비와 인건비 등으로 씁니다. 요양보호사가 받는 시급이 곧 이 금액인 것은 아닙니다.
 
-이 구분을 모르면 센터 광고의 숫자만 보고 월급을 오해하기 쉽습니다. 임금은 센터가 요양보호사와 따로 맺는 근로계약으로 정해지므로, 면접 때 시급 산정 기준을 문서로 받아 두는 것이 안전합니다. 수가의 상세 내용은 [방문요양 비용 계산](/info/cost/home-care-cost/) 글에 있습니다.
+이 구분을 모르면 센터 광고의 숫자만 보고 월급을 오해하기 쉽습니다. 임금은 센터가 요양보호사와 따로 맺는 근로계약으로 정해지므로, 면접 때 시급 산정 기준을 문서로 받아 두는 것이 안전합니다. 수가의 상세 내용은 [방문요양 비용 계산](/page/page15/home-care-cost) 글에 있습니다.
 
 ## 재가와 시설은 어떻게 다른가요?
 근무 방식이 가장 큰 차이입니다.
@@ -36,7 +37,7 @@ related: caregiver-duties, caregiver-license, home-care-visit, home-care-cost, f
 
 시설 요양보호사는 요양원 같은 시설에서 교대로 일합니다. 근무표에 따라 정해진 시간을 채우고 야간 근무가 포함될 수 있어, 월 근무시간이 비교적 일정한 대신 야간·휴일 근무의 보상 방식을 계약서에서 살펴봐야 합니다.
 
-두 방식 중 어느 쪽이 더 낫다고 단정할 수 없고, 본인의 생활 시간과 체력에 맞는 쪽을 고르면 됩니다. 일의 내용 차이는 [요양보호사가 하는 일](/info/caregiver/caregiver-duties/) 글에서 정리했습니다.
+두 방식 중 어느 쪽이 더 낫다고 단정할 수 없고, 본인의 생활 시간과 체력에 맞는 쪽을 고르면 됩니다. 일의 내용 차이는 [요양보호사가 하는 일](/bbs/rwdboard/caregiver/caregiver-duties) 글에서 정리했습니다.
 
 ## 장기근속장려금은 어떻게 반영되나요?
 2026년에는 같은 기관에서 1년 이상 근무하면 장기근속장려금을 받을 수 있게 되었습니다. 이전에는 3년 이상 근속이 기준이었습니다. 금액은 월 5만원부터 시작해 근속 기간에 따라 늘어나며, 최대 월 18만원까지입니다. 시설 종사자는 재가보다 3만원이 더 붙고, 인력 확보가 어려운 지역에는 월 5만원의 추가 수당이 있습니다.
@@ -51,7 +52,7 @@ related: caregiver-duties, caregiver-license, home-care-visit, home-care-cost, f
 - 장기근속장려금이 급여에 포함되는지, 따로 받는지
 - 4대 보험 가입과 퇴직금 지급 조건
 
-기관을 찾는 방법은 [장기요양기관 찾기](/info/choose/find-agency/) 글을 참고하면 됩니다.
+기관을 찾는 방법은 [장기요양기관 찾기](/bbs/rwdboard/choose/find-agency) 글을 참고하면 됩니다.
 
 ## 자주 묻는 질문
 ### 요양보호사 월급 평균은 얼마인가요?
@@ -64,7 +65,7 @@ related: caregiver-duties, caregiver-license, home-care-visit, home-care-cost, f
 2026년 기준 안내는 같은 기관에서의 근속을 기준으로 합니다. 기관을 옮길 때 근속 기간이 합산되는지는 공단 안내를 확인하세요.
 
 ### 자격증만 있으면 바로 일할 수 있나요?
-자격증을 받은 뒤 기관과 근로계약을 맺고 일합니다. 자격증 취득 순서는 [요양보호사 자격증 따는 순서](/info/caregiver/caregiver-license/) 글을 참고하세요.
+자격증을 받은 뒤 기관과 근로계약을 맺고 일합니다. 자격증 취득 순서는 [요양보호사 자격증 따는 순서](/bbs/rwdboard/caregiver/caregiver-license) 글을 참고하세요.
 
 ## 출처
 - 국민건강보험공단 노인장기요양보험 | 월 한도액 및 급여비용(2026.1.1. 기준) | https://www.longtermcare.or.kr/npbs/e/b/502/npeb502m01.web?menuId=npe0000002742 | 2026-12-17

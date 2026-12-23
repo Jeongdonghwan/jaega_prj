@@ -11,3 +11,9 @@ tsconfig.tsbuildinfo
 public/og/
 build.log
 content/_bad/
+out_s/
+# 점검 보고서·작업 자료(저장소에 넣지 않음)
+CHECK-REPORT-DATA.md
+CROSS-CHECK.md
+*_rows.json
+data/raw/

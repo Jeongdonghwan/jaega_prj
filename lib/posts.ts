@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fill, FACTS } from './facts';
-import { catOf } from './cats';
+import { catOf, catPath } from './cats';
 
 export type Block =
   | { t: 'p'; text: string }
@@ -135,7 +135,7 @@ export function getPosts(): Post[] {
 
 export const getPost = (cat: string, slug: string) => getPosts().find((p) => p.cat === cat && p.slug === slug);
 export const postsIn = (cat: string) => getPosts().filter((p) => p.cat === cat);
-export const postPath = (p: Pick<Post, 'cat' | 'slug'>) => `/info/${p.cat}/${p.slug}/`;
+export const postPath = (p: Pick<Post, 'cat' | 'slug'>) => `${catPath(p.cat)}/${p.slug}`;
 export const ogKey = (p: Pick<Post, 'cat' | 'slug'>) => `info-${p.cat}-${p.slug}`;
 
 // 관련 글: 프런트매터 related 먼저, 모자라면 같은 분류 검색량 순
@@ -149,7 +149,7 @@ export function relatedOf(p: Post, n = 5) {
   return picked.slice(0, n);
 }
 
-// 글마다 FAQ 를 모은 목록 — 메인(앞 6개, 읽는 순서 글에서)과 /qna/(전부)에 쓴다
+// 글마다 FAQ 를 모은 목록 — 메인(앞 6개, 읽는 순서 글에서)과 자주 묻는 질문(전부)에 쓴다
 export const allFaqs = () => getPosts().flatMap((p) => p.faq.map((f) => ({ ...f, post: p })));
 export function homeFaqs(n = 6) {
   const g = getPosts().filter((p) => p.guide).sort((a, b) => a.guide! - b.guide!);

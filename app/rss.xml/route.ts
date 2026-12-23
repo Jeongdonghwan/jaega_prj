@@ -11,7 +11,7 @@ const plain = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/
 export function GET() {
   const items = getPosts().slice(0, 50).map((p) => {
     const link = `${SITE_URL}${enc(postPath(p))}`;
-    const body = [p.summary.join(' '), ...p.lead.map((b) => (b.t === 'p' ? b.text : '')), ...p.sections.flatMap((s) => [s.h, ...s.blocks.map((b) => (b.t === 'p' || b.t === 'h3' ? b.text : b.t === 'list' ? b.items.join(' ') : b.rows.map((r) => r.join(' ')).join(' ')))])].map(plain).filter(Boolean).join('\n');
+    const body = [p.summary.join(' '), ...p.lead.map((b) => (b.t === 'p' ? b.text : '')), ...p.sections.flatMap((s) => [s.h, ...s.blocks.map((b) => (b.t === 'p' || b.t === 'h3' ? b.text : b.t === 'list' ? b.items.join(' ') : b.rows.map((r) => r.join(' ')).join(' ')))]), ...(p.faq.length ? ['자주 묻는 질문', ...p.faq.flatMap((f) => [f.q, f.a])] : [])].map(plain).filter(Boolean).join('\n');
     return `<item><title>${esc(p.title)}</title><link>${link}</link><description>${esc(body)}</description><pubDate>${new Date(`${p.date}T09:00:00+09:00`).toUTCString()}</pubDate><guid isPermaLink="true">${link}</guid></item>`;
   });
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

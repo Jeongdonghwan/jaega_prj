@@ -5,6 +5,7 @@ description: 요양원 한 달 비용은 급여비용의 20%인 본인부담금�
 keyword: 요양원비용
 volume: 3280
 date: 2026-12-17
+updated: 2026-12-23
 base_year: 2026
 summary: 요양원 한 달 비용은 하루 급여비용에 입소 일수를 곱한 값의 {{copay_facility}}인 본인부담금과, 식재료비·상급침실료 같은 비급여를 합친 금액입니다. || 비급여 금액은 시설마다 달라 계약 전에 확인해야 합니다. || 기초생활수급자는 본인부담이 면제되고, 감경 대상은 감경률만큼 부담이 줄어듭니다.
 related: monthly-limit-copay, nursing-home-admission, home-care-cost, grade-benefits, long-term-care-insurance
@@ -27,7 +28,7 @@ related: monthly-limit-copay, nursing-home-admission, home-care-cost, grade-bene
 | 2등급 | {{facility_nursinghome_g2}} | {{facility_nursinghome_low_g2}} |
 | 3~5등급 | {{facility_nursinghome_g3_5}} | {{facility_nursinghome_low_g3_5}} |
 
-노인요양공동생활가정(소규모 시설)은 1일 급여비용이 1등급 {{facility_grouphome_g1}}, 2등급 {{facility_grouphome_g2}}, 3~5등급 {{facility_grouphome_g3_5}}으로 별도로 정해져 있습니다. 시설이 어느 구간에 해당하는지는 장기요양기관 정보에서 확인합니다. 시설을 고르는 순서는 [장기요양기관 찾기](/info/choose/find-agency/) 글에서 설명합니다.
+노인요양공동생활가정(소규모 시설)은 1일 급여비용이 1등급 {{facility_grouphome_g1}}, 2등급 {{facility_grouphome_g2}}, 3~5등급 {{facility_grouphome_g3_5}}으로 별도로 정해져 있습니다. 시설이 어느 구간에 해당하는지는 장기요양기관 정보에서 확인합니다. 시설을 고르는 순서는 [장기요양기관 찾기](/bbs/rwdboard/choose/find-agency) 글에서 설명합니다.
 
 ## 계산 예: 30일 입소하면 본인부담금은 얼마인가?
 아래는 배치 기준을 충족한 시설에서 30일 입소했을 때의 본인부담금을 계산한 예시입니다(예시이며 실제 금액은 시설과 입소 일수에 따라 다릅니다).
@@ -56,7 +57,7 @@ related: monthly-limit-copay, nursing-home-admission, home-care-cost, grade-bene
 | 40% 감경(12%) | 2,446,200원 × 12% | 293,544원 |
 | 60% 감경(8%) | 2,446,200원 × 8% | 195,696원 |
 
-어느 구간에 해당하는지는 건강보험료 기준 자료로 공단이 판단하므로 직접 가늠하지 말고 국민건강보험공단(1577-1000)에 신청해 확인합니다. 월 한도액 구조와 재가 감경은 [본인부담금과 월 한도액](/info/cost/monthly-limit-copay/) 글에 정리돼 있습니다.
+어느 구간에 해당하는지는 건강보험료 기준 자료로 공단이 판단하므로 직접 가늠하지 말고 국민건강보험공단(1577-1000)에 신청해 확인합니다. 월 한도액 구조와 재가 감경은 [본인부담금과 월 한도액](/page/page15/monthly-limit-copay) 글에 정리돼 있습니다.
 
 ## 계약 전에 시설에 물어볼 것
 비급여는 시설마다 금액과 범위가 달라 계약서에서 항목별로 확인합니다.
@@ -67,7 +68,7 @@ related: monthly-limit-copay, nursing-home-admission, home-care-cost, grade-bene
 4. 입소·퇴소 날짜에 따른 일할 계산 방식과 외박·입원 때 비용 처리.
 5. 보증금이나 입소금을 받는지. 받는다면 법령상 가능한 항목인지 공단에 문의합니다.
 
-재가로 같은 한도를 쓸 때의 비용과 비교하려면 [방문요양 비용](/info/cost/home-care-cost/) 글을, 입소 기준은 [요양원 입소 조건](/info/service/nursing-home-admission/) 글을 참고하세요.
+재가로 같은 한도를 쓸 때의 비용과 비교하려면 [방문요양 비용](/page/page15/home-care-cost) 글을, 입소 기준은 [요양원 입소 조건](/page/page26/nursing-home-admission) 글을 참고하세요.
 
 ## 자주 묻는 질문
 ### 요양원 비용은 월 한도액이 적용되나요?

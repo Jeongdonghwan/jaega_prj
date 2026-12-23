@@ -10,17 +10,19 @@ $PY -I scripts/check_posts.py >/dev/null || { $PY -I scripts/check_posts.py | gr
 $PY -I scripts/make_og.py
 rm -rf out
 SITE_URL=$URL npx next build
-rm -rf out/info/grade/_none out/info/grade/_none.txt
+node scripts/postbuild.js
+rm -f out/bbs/rwdboard/grade/_none.* out/page/page25/_none.*
 grep -q "$URL" out/sitemap.xml || { echo "sitemap에 도메인이 없음"; exit 1; }
 # 열린 글이 쓰는 og 만 남긴다(예약 글 제목 노출 방지)
 $PY -I - <<'PY'
 from pathlib import Path
 out = Path('out'); keep = {'home'}
-for d in (out / 'info').glob('*/*/'):
-    keep.add(f'info-{d.parent.name}-{d.name}')
+PG = {'page25': 'family-care', 'page26': 'service', 'page15': 'cost'}
+for f in [*(out / 'bbs/rwdboard').glob('*/*.html'), *(out / 'page').glob('*/*.html')]:
+    keep.add(f'info-{PG.get(f.parent.name, f.parent.name)}-{f.stem}')
 n = 0
 for f in (out / 'og').glob('*.jpg'):
-    if f.stem not in keep: f.unlink(); n += 1
+    if f.stem.startswith('info-') and f.stem not in keep: f.unlink(); n += 1
 print('og 정리: 지운 파일', n)
 PY
 REMOTE=$(git remote get-url origin)
