@@ -1,4 +1,4 @@
-2:I[2972,["972","static/chunks/972-17ea62b17795b286.js","86","static/chunks/app/bbs/rwdboard/%5Bcat%5D/page-9086c0060c06f7ce.js"],""]
+2:I[2972,["972","static/chunks/972-17ea62b17795b286.js","86","static/chunks/app/bbs/rwdboard/%5Bcat%5D/page-5021ac7fe35ac558.js"],""]
 3:I[4707,[],""]
 5:I[6423,[],""]
 4:["cat","caregiver","d"]
