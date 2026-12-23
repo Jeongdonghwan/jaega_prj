@@ -1,0 +1,15 @@
+User-Agent: *
+Allow: /
+Disallow: /*?_rsc=
+Disallow: /bbs/*.txt$
+Disallow: /page/*.txt$
+Disallow: /shop_info/*.txt$
+Disallow: /contact.txt$
+Disallow: /index.txt$
+Disallow: /welfare.txt$
+Disallow: /homecare.txt$
+Disallow: /fit.txt$
+Disallow: /find.txt$
+Disallow: /find/*.txt$
+
+Sitemap: https://www.ggsilver.co.kr/sitemap.xml
