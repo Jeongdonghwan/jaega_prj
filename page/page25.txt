@@ -1,4 +1,4 @@
-2:I[2972,["972","static/chunks/972-17ea62b17795b286.js","30","static/chunks/app/page/%5Bpg%5D/page-c9a492c004a1a148.js"],""]
+2:I[2972,["972","static/chunks/972-17ea62b17795b286.js","30","static/chunks/app/page/%5Bpg%5D/page-e5f19b6f667410ae.js"],""]
 3:I[4707,[],""]
 5:I[6423,[],""]
 4:["pg","page25","d"]
